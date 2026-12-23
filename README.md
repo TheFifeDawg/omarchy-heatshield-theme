@@ -69,11 +69,15 @@ On an Omarchy laptop: **Install > Style > Theme**, paste the same URL.
 
 ## Wallpapers
 
-The three wallpapers are AI-generated original art. They contain no text, numbers or logos.
+All seven wallpapers are AI-generated original art. They contain no text, numbers or logos.
 
-- `1-reentry.jpg`: the tiled belly of a returning craft glowing with blaze-orange plasma at its rim, above the cyan-white limb of a planet. loads as the default
-- `2-tiles.jpg`: a close view of hexagonal ceramic heat-shield tiles, with a river of blaze-orange plasma burning through the seams and a steel-indigo frame at the edges
-- `3-limb.jpg`: a blaze-orange reentry trail streaking over the curved, glowing limb of a planet at orbital dawn
+- `1-reentry.jpg`: a steel spacecraft coming in belly-first on reentry, its tiled underside glowing blaze orange and trailing plasma above the cyan limb of a planet. loads as the default
+- `2-liftoff.jpg`: a tall steel rocket and booster lifting off beside a launch tower, with a blaze-orange engine plume lighting up billowing clouds at twilight
+- `3-ascent.jpg`: a steel rocket climbing straight up on a long, bright blaze-orange exhaust plume, above the curved limb of a planet
+- `4-hotstage.jpg`: a steel upper stage separating from its booster high above a planet, with a ring of blaze-orange engine fire between the two
+- `5-landing.jpg`: a steel spacecraft descending on a single blaze-orange landing burn between two catch towers, with steam and spray over dark water
+- `6-tiles.jpg`: a close view of hexagonal ceramic heat-shield tiles, with a river of blaze-orange plasma burning through the seams and a steel-indigo frame at the edges
+- `7-limb.jpg`: a blaze-orange reentry trail streaking over the curved, glowing limb of a planet at orbital dawn
 
 They're sized 1848×2448 for the Samsung Galaxy Z Fold 8 inner screen and framed to center-crop cleanly to the cover screen (1248×1972). The first one loads as the default.
 
